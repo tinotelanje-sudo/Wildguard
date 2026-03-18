@@ -1,0 +1,42 @@
+[
+  {
+    "timestamp": "2026-02-23T21:38:42.000Z",
+    "sensor_id": "CAM-001",
+    "sensor_type": "camera",
+    "value": "pattern_match_tiger_0.89",
+    "location": [3.139, 101.6869],
+    "prediction": "harimau"
+  },
+  {
+    "timestamp": "2026-02-23T21:39:15.000Z",
+    "sensor_id": "AUD-042",
+    "sensor_type": "audio",
+    "value": "freq_roar_low_85db",
+    "location": [3.141, 101.69],
+    "prediction": "harimau"
+  },
+  {
+    "timestamp": "2026-02-23T21:40:02.000Z",
+    "sensor_id": "THR-012",
+    "sensor_type": "thermal",
+    "value": "temp_38.5c_mass_large",
+    "location": [3.135, 101.68],
+    "prediction": "gajah"
+  },
+  {
+    "timestamp": "2026-02-23T21:40:45.000Z",
+    "sensor_id": "MOT-009",
+    "sensor_type": "motion",
+    "value": "velocity_4.2ms_erratic",
+    "location": [3.145, 101.695],
+    "prediction": "harimau"
+  },
+  {
+    "timestamp": "2026-02-23T21:41:30.000Z",
+    "sensor_id": "VIB-005",
+    "sensor_type": "vibration",
+    "value": "mag_7.2_heavy_step",
+    "location": [3.13, 101.675],
+    "prediction": "gajah"
+  }
+]

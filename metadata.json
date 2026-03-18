@@ -1,0 +1,5 @@
+{
+  "name": "Remix: WildGuard AI: Predator Monitoring System",
+  "description": "Real-time AI-powered sensor monitoring system for detecting and tracking wild animal threats using multi-modal sensor fusion and a role-based access control system.",
+  "requestFramePermissions": []
+}
